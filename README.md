@@ -1,44 +1,44 @@
-# Smart Ecommerce System Web App
+# Smart Ecommerce System
 
-This adds a browser-based frontend and a small Node.js backend to the existing C++ text-file data project.
+This is a simple terminal-based ecommerce management program written in C++.
 
-## Requirements
+## Main Features
 
-- Node.js 18 or newer
+- Login and register customer accounts
+- View and search products
+- Add products to cart and checkout
+- View order history
+- Recommend products based on views and purchases
+- Admin can add, edit, and delete products
+- Admin can view statistics and orders
+
+## Demo Accounts
+
+- Admin: `admin` / `admin123`
+- Sample customers: check `data/users.txt`
+
+## Build
+
+Run this command in the project folder:
+
+```powershell
+g++ -std=c++17 -Ihehe main.cpp Database.cpp Product.cpp User.cpp Order.cpp ShoppingCart.cpp RecommendationEngine.cpp -o ecommerce_app.exe
+```
 
 ## Run
 
 ```powershell
-npm start
+.\ecommerce_app.exe
 ```
-
-Open:
-
-```text
-http://localhost:3000
-```
-
-## Demo Logins
-
-- Admin: `admin` / `admin123`
-- Customer: `minhoang` / `123456`
-
-## What Is Included
-
-- Product browsing and search
-- Sign in, sign up, and guest access
-- Admin product creation and deletion
-- Product view tracking
-- Local cart in the browser
-- Checkout and order history
-- Simple recommendations based on product views and purchases
 
 ## Project Structure
 
 ```text
-backend/server.js     Node.js API and static file server
-frontend/index.html   Web page
-frontend/styles.css   Page styling
-frontend/app.js       Browser behavior
-data/*.txt            Existing text-file storage
+main.cpp                         main menu and program flow
+Database.cpp                     read/write data from txt files
+Product.cpp, User.cpp, Order.cpp main classes
+ShoppingCart.cpp                 shopping cart
+RecommendationEngine.cpp         product recommendation logic
+hehe/*.h                         header files
+data/*.txt                       program data
 ```
